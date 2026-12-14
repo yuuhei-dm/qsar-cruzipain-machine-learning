@@ -1,0 +1,66 @@
+{
+  "source_records": 1080,
+  "source_exact_records": 739,
+  "source_canonical_structures": 794,
+  "source_exact_canonical_structures": 549,
+  "structural_structures": 794,
+  "supervised_structures": 427,
+  "supervised_input_records": 427,
+  "censored_records": 200,
+  "retained_flags_in_supervised_inputs": {
+    "potential_duplicate": 0,
+    "validity_comment": 23
+  },
+  "identical_copies_beyond_first": 1,
+  "row_qsar_status": {
+    "included": 427,
+    "multiple_unverified_contexts": 244,
+    "censored": 199,
+    "missing_relation": 141,
+    "unresolved_discordance": 52,
+    "possible_scale_reexpression": 12,
+    "scale_conflict": 2,
+    "conflicting_censored_bound": 1,
+    "reported_interval": 1,
+    "unverified_dose_response": 1
+  },
+  "structural_decisions": {
+    "included": 427,
+    "no_eligible_exact": 247,
+    "multiple_unverified_contexts": 93,
+    "unresolved_discordance": 19,
+    "possible_scale_reexpression": 6,
+    "unverified_dose_response": 1,
+    "conflicting_censored_bound": 1
+  },
+  "row_transformations": {
+    "unchanged": 1080
+  },
+  "parameters": {
+    "discordance_min_span": 1.0,
+    "pchembl_abs_tolerance": 0.05,
+    "comparability_fields": [
+      "Assay ChEMBL ID",
+      "Document ChEMBL ID",
+      "Assay Description",
+      "Assay Type",
+      "BAO Label",
+      "Assay Organism",
+      "Assay Parameters",
+      "Assay Variant Accession",
+      "Assay Variant Mutation",
+      "Properties"
+    ]
+  },
+  "source_sha256": {
+    "data/raw/CHEMBL3563IC50 - CHEMBL3563IC50.csv": "7e600dcb901bd905dfc5c5819e6d2d2ee3c62763e9341aa06804473fa7ca84e3",
+    "results/tables/audited_records.csv": "73663acecedadcb8bd370151476f2aa7077050cb45621c77b5c85f5576fdd137",
+    "results/metrics/audit_summary.json": "1cb2724435e6b40a97905dbe5cefd0db3b360115df568a3e3b168b722be3386b"
+  },
+  "versions": {
+    "python": "3.12.14",
+    "rdkit": "2026.9.1",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2"
+  }
+}

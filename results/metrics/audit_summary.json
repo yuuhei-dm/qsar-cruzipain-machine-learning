@@ -1,0 +1,126 @@
+{
+  "rows": 1080,
+  "columns": 49,
+  "distinct_text_smiles": 794,
+  "distinct_molecule_ids": 794,
+  "distinct_canonical": 794,
+  "valid_structure_rows": 1080,
+  "missing_smiles_rows": 0,
+  "invalid_nonmissing_smiles_rows": 0,
+  "multifragment_rows": 21,
+  "multifragment_structures": 13,
+  "assays": 89,
+  "documents": 65,
+  "year_range": [
+    2002,
+    2025
+  ],
+  "frequencies": {
+    "Standard Type": {
+      "IC50": 1080
+    },
+    "Standard Relation": {
+      "='": 740,
+      ">'": 168,
+      "": 141,
+      ">>'": 18,
+      "<'": 13
+    },
+    "relation": {
+      "=": 740,
+      ">": 168,
+      "": 141,
+      ">>": 18,
+      "<": 13
+    },
+    "Standard Units": {
+      "nM": 939,
+      "": 141
+    },
+    "Target ChEMBL ID": {
+      "CHEMBL3563": 1080
+    },
+    "Target Name": {
+      "Cruzipain": 1080
+    },
+    "Target Organism": {
+      "Trypanosoma cruzi": 1080
+    },
+    "Assay Type": {
+      "B": 1080
+    },
+    "BAO Label": {
+      "single protein format": 1000,
+      "assay format": 80
+    },
+    "Potential Duplicate": {
+      "0": 994,
+      "1": 86
+    },
+    "Data Validity Comment": {
+      "": 998,
+      "Outside typical range": 82
+    },
+    "activity_state": {
+      "exact_positive_nM": 739,
+      "censored": 199,
+      "missing_relation": 141,
+      "reported_interval": 1
+    }
+  },
+  "positive_standard_values": 939,
+  "exact_text_smiles": 549,
+  "exact_canonical": 549,
+  "exact_repeated_canonical": 118,
+  "pIC50_stats": {
+    "count": 739.0,
+    "mean": 5.925674991888186,
+    "std": 1.5525580112784043,
+    "min": 2.8299999994621503,
+    "25%": 4.7189725851718105,
+    "50%": 5.568636235841012,
+    "75%": 7.022878745280337,
+    "max": 10.045757490560675
+  },
+  "comparable_pchembl_rows": 692,
+  "pchembl_mismatch_rows": 2,
+  "identical_raw_rows_all_members": 2,
+  "identical_raw_rows_beyond_first": 1,
+  "repeated_canonical_groups": 196,
+  "discordant_exact_groups": 20,
+  "discordant_exact_rows": 54,
+  "review_rows": 527,
+  "review_reason_counts": {
+    "validity_comment": 82,
+    "exact_without_comparable_pchembl": 47,
+    "censored": 199,
+    "identical_raw_row": 2,
+    "missing_relation": 141,
+    "multiple_fragments": 21,
+    "discordant_exact_group": 54,
+    "potential_duplicate": 86,
+    "reported_interval": 1,
+    "pchembl_mismatch": 2,
+    "invalid_type:Value": 1
+  },
+  "source_sha256": {
+    "data/raw/CHEMBL3563IC50 - CHEMBL3563IC50.csv": "7e600dcb901bd905dfc5c5819e6d2d2ee3c62763e9341aa06804473fa7ca84e3",
+    "references/CheminfoGRAD.knwf": "2082f35bb99c9eaedda83594950ba57ec76e58061c2fcbf786acd7814cdeafe2",
+    "references/informacoes-do-trabalho.txt": "86a30b95874d2d1e6c014bf495bdedb3b54212b89af107a4c7eb16e62047eb49"
+  },
+  "parameters": {
+    "pchembl_abs_tolerance": 0.05,
+    "exact_group_min_span": 1.0,
+    "source_row_id_base": 1,
+    "activity_units": "nM"
+  },
+  "versions": {
+    "python": "3.12.14",
+    "system": "Darwin",
+    "machine": "arm64",
+    "rdkit": "2026.9.1",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2"
+  },
+  "audited_records_sha256": "73663acecedadcb8bd370151476f2aa7077050cb45621c77b5c85f5576fdd137"
+}

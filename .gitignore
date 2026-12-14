@@ -1,0 +1,42 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+.DS_Store
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.zip
+*.pptx
+
+# Retain the exact data snapshot and frozen split manifest.
+/data/**
+!/data/raw/
+!/data/raw/CHEMBL3563IC50 - CHEMBL3563IC50.csv
+/references/*
+!/references/qsar_splits_original.csv
+
+# Publish the final report and a concise audit record.
+/docs/*
+!/docs/academic-report.pdf
+!/docs/methodology.md
+
+# Version the portfolio results. The pipeline regenerates the full audit trail.
+/results/**
+!/results/figures/
+!/results/figures/pca_scores_clusters.png
+!/results/figures/qsar_observed_predicted.png
+!/results/metrics/
+!/results/metrics/audit_summary.json
+!/results/metrics/curation_summary.json
+!/results/metrics/qsar_summary.json
+!/results/tables/
+!/results/tables/lipinski_counts.csv
+!/results/tables/pca_variance.csv
+!/results/tables/qsar_cv_summary.csv
+!/results/tables/qsar_document_metrics.csv
+!/results/tables/qsar_test_metrics.csv
+!/results/tables/tutorial_class_test_metrics.csv
